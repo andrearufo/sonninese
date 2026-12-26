@@ -9,4 +9,4 @@ riferimenti:
     pagina: 15
 aggiunta: 2018-11-04
 ---
-Vedi anche [Biastemare](../biastemare/).
+Vedi anche [Biastemà](../biastemare/).

@@ -1,5 +1,6 @@
 ---
-lemma: "Biastemare"
+lemma: "Biastemà"
+varianti: ["biastemare"]
 tipo: ["verbo"]
 significato: "Bestemmiare"
 riferimenti:

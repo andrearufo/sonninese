@@ -109,7 +109,7 @@ Altri dubbi:
 
 - *s'accallocciato* nell'esempio di Accallocciare: *s'a accallocciato*?
 - Forme contratte di *vajone* e *vajona*: *vagliò / vaglió* o *vajò / vajó*?
-- Gli altri infiniti in *-are* del sito (*abbodenare, accallocciare, biastemare, cabbetare, stuvare*) sono italianizzati come *zellare*?
+- *Accallocciare* e *stuvare* sono italianizzati come *zellare*? Bono scrive *accalloccià*.
 - *Crovelle* (sanpietrino) e *crovèlla* di Bono (pietra che affiora) sono cose diverse: manca la seconda voce.
 
 ## Fonti
@@ -158,6 +158,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | *crovelle* e *crovèlla* non sono la stessa cosa | Andrea |
 | 27/12/2026 | *oje* e *vóie*, *vatto* e *vàtta*: esistono entrambi | Andrea |
 | 27/12/2026 | *zellà* è la forma corretta, *zellare* è italianizzata | Andrea |
+| 27/12/2026 | Infiniti accorciati: *abbodenà, biastemà, cabbetà* | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |

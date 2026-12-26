@@ -1,5 +1,6 @@
 ---
-lemma: "Abbodenare"
+lemma: "Abbodenà"
+varianti: ["abbodenare"]
 tipo: ["verbo"]
 significato: "Allacciare o fermare con un nodo"
 riferimenti:

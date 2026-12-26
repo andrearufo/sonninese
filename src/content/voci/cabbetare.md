@@ -1,5 +1,6 @@
 ---
-lemma: "Cabbetare"
+lemma: "Cabbetà"
+varianti: ["cabbetare"]
 tipo: ["verbo"]
 significato: "Abitare"
 riferimenti:
