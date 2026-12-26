@@ -7,6 +7,10 @@ esempi:
     italiano: "Sono andato in campagna"
   - dialetto: "Iamoce anzembra"
     italiano: "Andiamoci insieme"
+riferimenti:
+  - opera: vocabolario
+    forma: "andàre, coniugazione"
+    pagina: 6
 aggiunta: 2026-09-25
 ---
 ### Presente
@@ -30,3 +34,5 @@ aggiunta: 2026-09-25
 | nu semo ite | noi siamo andati |
 | vu sete ite | voi siete andati |
 | isse ao ite | loro sono andati |
+
+Vedi anche [Ì](../i/).

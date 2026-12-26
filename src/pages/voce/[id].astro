@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { voci } from '../../voci';
+import { opere, voci } from '../../voci';
 
 export async function getStaticPaths() {
   const tutte = await voci();
@@ -9,7 +9,7 @@ export async function getStaticPaths() {
 }
 
 const { voce, prec, succ } = Astro.props;
-const { lemma, tipo, significato, esempi, fonte } = voce.data;
+const { lemma, accento, varianti, tipo, significato, esempi, fonte, riferimenti } = voce.data;
 const { Content } = await render(voce);
 const base = import.meta.env.BASE_URL;
 ---
@@ -17,8 +17,10 @@ const base = import.meta.env.BASE_URL;
   <a class="indietro" href={base}>← Tutte le voci</a>
   <article>
     <h1>{lemma}</h1>
-    <p class="tipo">{tipo.join(', ')}</p>
+    <p class="tipo">{accento && <><span class="accento">{accento}</span> · </>}{tipo.join(', ')}</p>
     <p class="significato">{significato}</p>
+
+    {varianti.length > 0 && <p>Anche: <em>{varianti.join(', ')}</em></p>}
 
     {esempi.length > 0 && (
       <section>
@@ -40,6 +42,9 @@ const base = import.meta.env.BASE_URL;
     )}
 
     {fonte && <p class="fonte">Fonte: {fonte}</p>}
+    {riferimenti.map((r) => (
+      <p class="fonte">Attestata come <em>{r.forma}</em> in <a href={`${opere[r.opera].url}#page=${r.pagina}`}>{opere[r.opera].titolo}, p. {r.pagina} del PDF</a></p>
+    ))}
   </article>
 
   <nav class="scorri">
@@ -52,6 +57,7 @@ const base = import.meta.env.BASE_URL;
   .indietro { font: .875rem var(--sans); text-decoration: none; }
   h1 { font-size: clamp(2.25rem, 8vw, 3.25rem); line-height: 1.1; margin: 1.5rem 0 .25rem; letter-spacing: -.02em; }
   .tipo { margin: 0 0 1rem; }
+  .accento { color: var(--inchiostro); font-style: normal; }
   .significato { font-size: 1.375rem; margin: 0 0 2rem; }
   h2 { font: 600 .75rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--tenue); margin: 2rem 0 .75rem; }
   figure { margin: 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--accento); }
@@ -63,6 +69,7 @@ const base = import.meta.env.BASE_URL;
   article :global(th), article :global(td) { padding: .35rem .75rem .35rem 0; border-bottom: 1px solid var(--riga); }
   article :global(td:first-child) { font-style: italic; }
   .fonte { margin-top: 2rem; color: var(--tenue); font: .875rem var(--sans); }
+  .fonte + .fonte { margin-top: .5rem; }
   .scorri { display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--riga); font: .9375rem var(--sans); }
   .scorri a { text-decoration: none; }
 </style>

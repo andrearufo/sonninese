@@ -1,5 +1,6 @@
 ---
-lemma: "Vagliona"
+lemma: "Vajona"
+varianti: ["vagliona"]
 tipo: ["sostantivo"]
 significato: "Ragazza"
 aggiunta: 2018-11-04

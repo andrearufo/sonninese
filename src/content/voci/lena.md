@@ -1,6 +1,11 @@
 ---
 lemma: "Lena"
+accento: "Léna"
 tipo: ["sostantivo"]
-significato: "Legno"
+significato: "Legna"
+riferimenti:
+  - opera: vocabolario
+    forma: "léna"
+    pagina: 31
 aggiunta: 2018-11-05
 ---

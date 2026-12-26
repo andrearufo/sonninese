@@ -24,7 +24,7 @@ const base = import.meta.env.BASE_URL;
       <h2>{l}</h2>
       <ul>
         {gruppo.map((v) => (
-          <li data-k={chiave(`${v.data.lemma} ${v.data.significato}`)}>
+          <li data-k={chiave([v.data.lemma, ...v.data.varianti, v.data.significato].join(' '))}>
             <a href={`${base}voce/${v.id}/`}>{v.data.lemma}</a>
             <span class="tipo">{v.data.tipo.join(', ')}</span>
             <span class="sig">{v.data.significato}</span>
