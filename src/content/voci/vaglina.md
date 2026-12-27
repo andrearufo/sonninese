@@ -1,6 +1,7 @@
 ---
 lemma: "Vaglina"
 accento: "Vaglìna"
+varianti: ["vajina"]
 tipo: ["sostantivo"]
 significato: "Gallina"
 riferimenti:

@@ -192,6 +192,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | *melegnana* = melanzana; assente in Bono, Cardosi e Pennacchia | Andrea |
 | 27/12/2026 | *jo nceunzo* = il gelso; Bono scrive *'ngéuzo* | Andrea |
 | 27/12/2026 | *vajò* = ragazzo, *vajó* = ragazza, *vàjo* = gallo | Andrea |
+| 27/12/2026 | *gl* e *j* suonano più o meno uguali: *vaglina* / *vajina* è solo grafia | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |
