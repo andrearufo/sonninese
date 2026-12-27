@@ -193,6 +193,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | *ì*, presente: *je vango, tu vai', isso và, nu iamo, vu iate, isse vao*; il sito aveva *vaie*. Voce Ire unita a Ì: si preferiscono gli infiniti non italianizzati | Andrea |
 | 27/12/2026 | *s'accallocciato* = si è accallocciato; *s'accalloccia* = si accalloccia | Andrea |
 | 27/12/2026 | *abballe* = giù; *angima* = sopra (Bono *a 'ncima*); *deqquà* = di qua; *dellà* = di là | Andrea |
+| 27/12/2026 | *dellà* è più preciso, *dessà* più generico | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |
