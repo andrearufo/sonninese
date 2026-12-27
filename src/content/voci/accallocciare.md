@@ -1,5 +1,6 @@
 ---
-lemma: "Accallocciare"
+lemma: "Accalloccià"
+varianti: ["accallocciare"]
 tipo: ["verbo"]
 significato: "Accoccolarsi, abbracciare stretto e con un fare caloroso"
 esempi:
