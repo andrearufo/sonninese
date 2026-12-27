@@ -51,7 +51,7 @@ Tre generi, non due. La distinzione è descritta in modo esplicito da Cardosi:
 
 - Soggetto: *jé, tu, isso, nu, vu, isse*. [C]
 - Dimostrativi a tre gradi: *chísto* (vicino a chi parla), *chìscio* (vicino a chi ascolta), *chíglio* (lontano). [B] [C]
-- Neutri: *chésto, chésso, chéllo*. [B, interpretazione ded.]
+- Neutri: *chésto* (vicino a chi parla), *chésso* (vicino a chi ascolta), *chéllo* (lontano). [Andrea] [B]
 - Luogo: *aiécco* (qui), *allòco* (là); *d'éccota, d'éssota, d'éllota* (per di qua, per costà, per di là). [B] [C]
 - Possessivi attaccati al nome: *fratemo, fratto, mammeta, patto* [sito]; *sòrma, sòrda* [sito] [B]; *càsta* (casa tua) [B]. Staccato e dopo il nome: *lingua me* (la mia lingua) [Andrea], *paese méio* [P]. "Questo è mio" è *chesto è mè*; esistono anche *mejo* e *meo*, che Andrea non usa.
 
@@ -194,7 +194,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | *s'accallocciato* = si è accallocciato; *s'accalloccia* = si accalloccia | Andrea |
 | 27/12/2026 | *abballe* = giù; *angima* = sopra (Bono *a 'ncima*); *deqquà* = di qua; *dellà* = di là | Andrea |
 | 27/12/2026 | *dellà* è più preciso, *dessà* più generico | Andrea |
-| 27/12/2026 | *aesso* = lì, dove sei tu (Pennacchia *aiesso*). Tre gradi: *aecco* vicino a chi parla, *aesso* vicino a chi ascolta, *alloco* lontano da entrambi (ded.) | Andrea |
+| 27/12/2026 | *aesso* = lì, dove sei tu (Pennacchia *aiesso*). Tre gradi: *aecco* vicino a chi parla, *aesso* vicino a chi ascolta, *alloco* lontano da entrambi. Lo stesso per *chesto, chesso, chello* | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |
