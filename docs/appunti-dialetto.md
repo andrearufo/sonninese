@@ -137,7 +137,6 @@ Il campo `accento` viene da Bono, solo dove la forma coincide. *í* e *ú* sono 
 Altri dubbi:
 
 - *s'accallocciato* nell'esempio di Accallocciare: *s'a accallocciato*?
-- Forme contratte di *vajone* e *vajona*: *vagliò / vaglió* o *vajò / vajó*?
 - *Accallocciare* e *stuvare* sono italianizzati come *zellare*? Bono scrive *accalloccià*.
 - *Crovelle* (sanpietrino) e *crovèlla* di Bono (pietra che affiora) sono cose diverse: manca la seconda voce.
 
@@ -192,6 +191,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | Presente di *potè*, completo | Andrea |
 | 27/12/2026 | *melegnana* = melanzana; assente in Bono, Cardosi e Pennacchia | Andrea |
 | 27/12/2026 | *jo nceunzo* = il gelso; Bono scrive *'ngéuzo* | Andrea |
+| 27/12/2026 | *vajò* = ragazzo, *vajó* = ragazza, *vàjo* = gallo | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |

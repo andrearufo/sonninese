@@ -10,4 +10,4 @@ riferimenti:
     pagina: 60
 aggiunta: 2018-11-04
 ---
-Anche nella forma contratta _vagliò_
+Nella forma contratta è _vajò_, con la _o_ aperta. Da non confondere con [Vàjo](../vaglio/), il gallo.

@@ -1,5 +1,6 @@
 ---
-lemma: "Vàglio"
+lemma: "Vàjo"
+varianti: ["vàglio"]
 tipo: ["sostantivo"]
 significato: "Gallo"
 riferimenti:
@@ -8,4 +9,4 @@ riferimenti:
     pagina: 60
 aggiunta: 2018-11-04
 ---
-Da non confondere con _vagliò_ (ridotto di _vaglione_ o _vajone_, ragazzo) o _vaglio_ (oggetto per separare materiale) o _vaglió'_ (ridotto di _vagliona_ o _vajona_, ragazza).
+Attenzione all'accento: _vàjo_ è il gallo, _vajò_ è il ragazzo ([Vajone](../vaglione/)), _vajó_ è la ragazza ([Vajona](../vagliona/)). Da non confondere nemmeno con il _vaglio_, l'oggetto per separare materiale.

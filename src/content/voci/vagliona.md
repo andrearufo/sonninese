@@ -5,4 +5,4 @@ tipo: ["sostantivo"]
 significato: "Ragazza"
 aggiunta: 2018-11-04
 ---
-Anche nella forma contratta _vaglió_
+Nella forma contratta è _vajó_, con la _o_ chiusa.
