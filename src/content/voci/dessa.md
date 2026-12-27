@@ -10,4 +10,4 @@ aggiunta: 2026-12-27
 ---
 Usato in _pe dessà_, "per di là". Indica un posto lontano da chi parla.
 
-Vedi anche [Aecco](../aecco/).
+Vedi anche [Aecco](../aecco/) e [Dellà](../della/).
