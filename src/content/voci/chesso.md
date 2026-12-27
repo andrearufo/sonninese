@@ -3,6 +3,9 @@ lemma: "Chesso"
 accento: "Chésso"
 tipo: ["pronome"]
 significato: "Questo, codesta cosa vicino a te"
+esempi:
+  - dialetto: "Che è chesso?"
+    italiano: "Che cos'è questo?"
 riferimenti:
   - opera: vocabolario
     forma: "chésso"
