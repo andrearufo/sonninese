@@ -74,8 +74,14 @@ Tre generi, non due. La distinzione è descritta in modo esplicito da Cardosi:
 - Altre forme usate da Andrea (27/12/2026): *n'è* (non è), *i* (congiunzione "e"), *ca doppo* (che poi), *a mi me* (a me), *a ti te* (a te), *no sacco* (un sacco), *nisciuno* (nessuno), *chesta* (questa).
 - **Negazione:** *no vengo* (non vengo), *no lo saccio* (non lo so); si contrae in *n'è* (non è) e *nzo capito* (non ho capito, da *no so capito*). Dopo *n* la *s* diventa *z*, come in *anzembra*. [Andrea; regola ded.] Con un pronome in mezzo la *s* resta: *nte so capito* (non ti ho capito). [Andrea] "Non l'ho capito" è *no'so capito*: il pronome *lo* si fonde con *no*. [Andrea; spiegazione ded.] Compare anche *non dico*: alternanza da chiarire.
 - **Complemento oggetto** senza *a*: *je so visto Mario* (io ho visto Mario). In *nte so capito* nessuno aggiungerebbe *a tì*. [Andrea]
-- **Potere:** *pozzo* (posso), *po* (puoi), *polo* (possono). [Andrea]
+- **Terza plurale** dei verbi brevi: *ce stao* (ci sono), *veo* (vengono), *teo* (tengono, hanno), *vao* (vanno). [Andrea] [sito]
+- *Tremmì*: origine incerta. Cardosi la dice austriaca; Bono ha *tremmínte*, che potrebbe venire da "tieni a mente", come "tener mente" per "guardare". [ipotesi di Claude, da verificare]
+- *Jone*: esclamazione di dissenso, scoramento, perdita di pazienza. Origine sconosciuta; Bono scrive *ihóne*, "ohi, aiuto!". [Andrea] [B]
+- **Potere:** *potè*: *je pozzo, tu po, isso pò, nu potemo, vu potete, isse polo*. [Andrea] [B] per *pólo*
 - *Come* e *comme*: si usano entrambi, forse secondo la circostanza. [Andrea]
+- **Dovere:** *denca ì* o *denga ì* (devo andare), *deta ì* (devi andare). [Andrea] Corrispondono a *téngota* e *téta* di Cardosi, con *d-* al posto di *t-*.
+- *Zita* (tua zia), con il possessivo attaccato come *mammeta* e *càsta*; *Madonna mea* (Madonna mia): per "mia" si usano sia *mea* sia *mi*. [Andrea]
+- *Ì a crocà* (andare a dormire), *addemane cetto* (domani mattina presto; Bono *addemanecétto*). [Andrea] [B]
 - **Volere:** *ce vò* (ci vuole), *ce volo* (ci vogliono). [Andrea]
 - **Azione in corso:** *stongo a scrive* (sto scrivendo), *stai a fa* (stai facendo). [Andrea]
 - **Terza plurale** in *-eno*: *se troncheno* (si troncano), *useno* (usano). [Andrea]
@@ -98,7 +104,7 @@ Tre generi, non due. La distinzione è descritta in modo esplicito da Cardosi:
 ## Domande aperte per i parlanti
 
 1. In *vatto* la *-o* finale si sente piena? E la *-e* di *ite*?
-2. *Vao* o *vàvo* per "vanno"? Dipende dall'età o dalla zona del paese?
+2. Andrea dice *vao, teo, veo, stao*; Cardosi scrive *vàvo, tévo*. La *v* è più antica o di un'altra zona del paese?
 3. "Ha mangiato" e "hanno mangiato" sono *a magnato* e *ao magnato*?
 4. Quali parole vogliono *lo* e quali *jo*?
 5. Coniugazione di *esse, avé, fà, vedé, menì, tolle*, al presente, imperfetto e passato.
@@ -117,7 +123,6 @@ Possibili doppioni, varianti o refusi. Da non correggere senza conferma.
 | Cannateje | Bono: *cannatéglie* |
 | Crucci | Bono: *crúccia*; Cardosi: *a crucce* |
 | Ammassà | Bono: detto del pane |
-| Tremmì | Cardosi: *tremì*, con l'origine austriaca |
 
 ### Significati discordi
 
@@ -184,6 +189,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | *zellà* è la forma corretta, *zellare* è italianizzata | Andrea |
 | 27/12/2026 | Infiniti accorciati: *abbodenà, biastemà, cabbetà* | Andrea |
 | 27/12/2026 | Uso di *bia* (solo), *mo* (adesso), *accosì* (così), *pe* (per) | Andrea |
+| 27/12/2026 | Presente di *potè*, completo | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |
