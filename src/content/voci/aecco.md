@@ -12,4 +12,4 @@ riferimenti:
     pagina: 99
 aggiunta: 2026-12-27
 ---
-Vedi anche [Alloco](../alloco/) e [Dessà](../dessa/).
+Vedi anche [Aesso](../aesso/), [Alloco](../alloco/) e [Dessà](../dessa/).
