@@ -40,10 +40,11 @@ Tre generi, non due. La distinzione è descritta in modo esplicito da Cardosi:
 |---|---|---|
 | Maschile | *jó cane*, *jó féro* (l'arnese) | *jé cani*, *jé féri* |
 | Neutro (materia) | *lo ferro* (il metallo), *lo piumbo, lo rame* | nessuno |
-| Femminile | *la* | da verificare |
+| Femminile | *la* | *le* (*le contrazione*) [Andrea] |
 
 - Quindi *jo* e *lo* **non sono intercambiabili**. *Lo fore* (la campagna) sembra seguire il neutro. [ded.]
 - In altri dialetti del Lazio meridionale sono neutri anche alimenti, colori e infiniti usati come nomi. [G] Per Sonnino è da verificare: *lo pano*? *lo vino*? *lo caso*?
+- Davanti a vocale il plurale maschile è *j'*: *j'accente*. [Andrea]
 - Con preposizione: *aglio célo* (al cielo) [P], *cóglio* (con il) [B].
 
 ## Pronomi e dimostrativi
@@ -52,7 +53,7 @@ Tre generi, non due. La distinzione è descritta in modo esplicito da Cardosi:
 - Dimostrativi a tre gradi: *chísto* (vicino a chi parla), *chìscio* (vicino a chi ascolta), *chíglio* (lontano). [B] [C]
 - Neutri: *chésto, chésso, chéllo*. [B, interpretazione ded.]
 - Luogo: *aiécco* (qui), *allòco* (là); *d'éccota, d'éssota, d'éllota* (per di qua, per costà, per di là). [B] [C]
-- Possessivi attaccati al nome: *fratemo, fratto, mammeta, patto* [sito]; *sòrma, sòrda* [sito] [B]; *càsta* (casa tua) [B].
+- Possessivi attaccati al nome: *fratemo, fratto, mammeta, patto* [sito]; *sòrma, sòrda* [sito] [B]; *càsta* (casa tua) [B]. Staccato e dopo il nome: *lingua me* (la mia lingua) [Andrea], *paese méio* [P]. "Questo è mio" è *chesto è mè*; esistono anche *mejo* e *meo*, che Andrea non usa.
 
 ## Verbi
 
@@ -65,11 +66,34 @@ Tre generi, non due. La distinzione è descritta in modo esplicito da Cardosi:
 | vu | iàte | iate | tenéte | téveta |
 | isse | vàvo | vao | tévo | tévota |
 
+- Forme usate da Andrea scrivendo in dialetto (27/12/2026):
+  - presente: *saccio* (so), *cerco*, *vedemo* (vediamo), *volo* (vogliono);
+  - seconda persona in *-e*: *tu dice*, *me capisce*, *t'addistre*;
+  - infinito con pronome: *scrivete* (scriverti);
+  - negazione *no*: *no lo saccio*. Qui *lo* riprende una frase intera, come il neutro. [ded.]
+- Altre forme usate da Andrea (27/12/2026): *n'è* (non è), *i* (congiunzione "e"), *ca doppo* (che poi), *a mi me* (a me), *a ti te* (a te), *no sacco* (un sacco), *nisciuno* (nessuno), *chesta* (questa).
+- **Negazione:** *no vengo* (non vengo), *no lo saccio* (non lo so); si contrae in *n'è* (non è) e *nzo capito* (non ho capito, da *no so capito*). Dopo *n* la *s* diventa *z*, come in *anzembra*. [Andrea; regola ded.] Con un pronome in mezzo la *s* resta: *nte so capito* (non ti ho capito). [Andrea] "Non l'ho capito" è *no'so capito*: il pronome *lo* si fonde con *no*. [Andrea; spiegazione ded.] Compare anche *non dico*: alternanza da chiarire.
+- **Complemento oggetto** senza *a*: *je so visto Mario* (io ho visto Mario). In *nte so capito* nessuno aggiungerebbe *a tì*. [Andrea]
+- **Potere:** *pozzo* (posso), *po* (puoi), *polo* (possono). [Andrea]
+- *Come* e *comme*: si usano entrambi, forse secondo la circostanza. [Andrea]
+- **Volere:** *ce vò* (ci vuole), *ce volo* (ci vogliono). [Andrea]
+- **Azione in corso:** *stongo a scrive* (sto scrivendo), *stai a fa* (stai facendo). [Andrea]
+- **Terza plurale** in *-eno*: *se troncheno* (si troncano), *useno* (usano). [Andrea]
+- *Nze riescen'à scrive* (non si riescono a scrivere: il verbo va al plurale), *nzo precise* (non sono precise): stessa *s* che diventa *z*, e *so* vale anche "sono" (loro). [Andrea]
+- *Allo parlato* (nel parlato): *allo* con il neutro, *aglio* con il maschile. [Andrea; regola ded.]
+- *Tocca tò* (tocca a te): *tò* da chiarire, accanto ad *a ti te*. [Andrea]
+- **Condizionale** in *-ia*: *deciaria* (direi), *saria* (sarebbe), *mettaria* (metterebbe). Al passato con *esse*: *je lo saria scritto* (io l'avrei scritto). [Andrea]
+- **"Se" ipotetico:** *si* (*si tu parle*), distinto dal riflessivo *se* (*se dice*). [Andrea]
+- **Pronomi uniti:** *mi'e scrivo* (me li scrivo), da *me* + *je*; *mi'o scrivo* (me lo scrivo), da *me* + *jo*. [Andrea; spiegazione ded.]
+- Frase di Claude corretta da Andrea, utile come modello: *Je so capito quase tutto. Stongo a 'mparà, i me pare ca chesta lingua è bella. Certe sone nze riescen'à scrive, però si tu parle, je mi'e scrivo come pozzo.*
+- **Luogo:** *aecco* (qui; Bono *aiécco*, Cardosi *ajecco*); *pe dessà* (per di là, da quelle parti, lontano da chi parla). Cardosi dà *d'essota* come "per costà". [Andrea] [C]
 - Infiniti accorciati: *abbozzà, menì, tenè*. [B] Alcune voci del sito hanno però *-are*.
 - *Andare* al passato: *so ito, si ito, a ito, semo ite, sete ite, ao ite*. [sito]
 - Con altri verbi: *lo si tuto* (l'hai preso) [sito], ma *ò sentito* (ho sentito) e *m'a ditto* (mi ha detto) [C]. 
 - **Ausiliare:** *so magnato* = "ho mangiato" (confermato da Andrea). Nei testi: *so fatto, so trovato, si ditto, si fatto, semo sonato, sete fatto* [B] [P]. Quindi *esse* con prima e seconda persona anche nei verbi transitivi, *avé* con la terza: *m'a ditto*. [ded.] Resta fuori *ò sentito* di Cardosi: errore, influsso dell'italiano o eccezione?
 - Imperfetto: *jeva* (andavo) [C], *steva* [P].
+
+> Avvertenza di Andrea: nel parlato molte parole si troncano e certi suoni non si riescono a scrivere. Le grafie qui sono approssimazioni.
 
 ## Domande aperte per i parlanti
 
@@ -159,6 +183,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | *oje* e *vóie*, *vatto* e *vàtta*: esistono entrambi | Andrea |
 | 27/12/2026 | *zellà* è la forma corretta, *zellare* è italianizzata | Andrea |
 | 27/12/2026 | Infiniti accorciati: *abbodenà, biastemà, cabbetà* | Andrea |
+| 27/12/2026 | Uso di *bia* (solo), *mo* (adesso), *accosì* (così), *pe* (per) | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |
