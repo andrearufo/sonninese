@@ -190,6 +190,7 @@ Sonnino.Info pubblica i testi con autorizzazione e ne vieta la modifica e l'uso 
 | 27/12/2026 | Infiniti accorciati: *abbodenà, biastemà, cabbetà* | Andrea |
 | 27/12/2026 | Uso di *bia* (solo), *mo* (adesso), *accosì* (così), *pe* (per) | Andrea |
 | 27/12/2026 | Presente di *potè*, completo | Andrea |
+| 27/12/2026 | *melegnana* = melanzana; assente in Bono, Cardosi e Pennacchia | Andrea |
 | 27/12/2026 | *forano* e *furano*: due forme della stessa parola | Andrea |
 | 27/12/2026 | Si scrive *vajone*, con la *j* | Andrea |
 | 27/12/2026 | Accenti: *ceràsa, pèrseca, pescólla, sfiùzza*; *sòrda* aperta, *chióvo* chiusa | Andrea |
